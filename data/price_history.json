@@ -4528,6 +4528,12 @@
           "observed_at": "2026-12-19T07:09:18.406741+00:00",
           "price": 9999.44,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 7499.0,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -12857,6 +12863,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 5890.0,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 5890.0,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -18002,6 +18014,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 4190.0,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 4190.0,
           "stock_status": "limited_stock"
         }
@@ -27360,6 +27378,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 4477.0,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 4477.0,
           "stock_status": "limited_stock"
         }
@@ -41500,6 +41524,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 2248.99,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 2248.99,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -46645,6 +46675,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 3685.35,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 3685.35,
           "stock_status": "in_stock"
         }
@@ -53013,6 +53049,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 3990.0,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 3990.0,
           "stock_status": "limited_stock"
         }
@@ -65217,6 +65259,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 3970.75,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 3970.75,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -70648,6 +70696,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 3024.88,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 3024.88,
           "stock_status": "limited_stock"
         }
@@ -80665,6 +80719,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 3099.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 3099.99,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -85812,6 +85872,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 2599.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 2599.99,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -90345,6 +90411,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 2420.0,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 2420.0,
           "stock_status": "limited_stock"
         }
@@ -101408,6 +101480,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 3119.94,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 3119.94,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -103607,6 +103685,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 2745.99,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 2745.99,
           "stock_status": "limited_stock"
         }
@@ -108628,6 +108712,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 2257.99,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 2257.99,
           "stock_status": "limited_stock"
         }
@@ -116715,6 +116805,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 3640.03,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 3640.03,
           "stock_status": "limited_stock"
         }
@@ -132830,6 +132926,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 2497.16,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 2497.16,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -142424,6 +142526,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 8545.02,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 8545.02,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -148890,6 +148998,12 @@
         {
           "date": "2026-12-19",
           "observed_at": "2026-12-19T14:49:18.559592+00:00",
+          "price": 3295.99,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 3295.99,
           "stock_status": "limited_stock"
         }
@@ -159888,6 +160002,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 6699.99,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 6699.99,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -169903,6 +170023,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 3891.57,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 3891.57,
           "stock_status": "limited_stock"
         }
@@ -180141,6 +180267,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 4706.81,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 4706.81,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": "PC Garage",
@@ -185706,6 +185838,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 2470.51,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 2470.51,
           "stock_status": "in_stock"
         }
@@ -199015,6 +199153,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 2588.21,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 2588.21,
           "stock_status": "in_stock"
         }
@@ -219572,6 +219716,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 3999.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 3999.99,
+          "stock_status": "in_stock"
         }
       ],
       "reference_price": 4629.99,
@@ -221269,6 +221419,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 4490.0,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 4490.0,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -222154,6 +222310,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 5690.0,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 5690.0,
           "stock_status": "limited_stock"
         }
@@ -232036,6 +232198,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 2874.52,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 2874.52,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -234769,6 +234937,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 4690.0,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 4690.0,
           "stock_status": "limited_stock"
         }
@@ -242705,6 +242879,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 4124.49,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 4124.49,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -247883,6 +248063,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 3150.13,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 3150.13,
           "stock_status": "limited_stock"
         }
@@ -257335,6 +257521,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 5990.0,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 5990.0,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -262900,6 +263092,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 4236.01,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 4236.01,
           "stock_status": "in_stock"
         }
@@ -268856,6 +269054,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 2941.31,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 2941.31,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -273275,6 +273479,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 3882.91,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 3882.91,
           "stock_status": "in_stock"
         }
@@ -278820,6 +279030,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 4824.51,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 4824.51,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -282044,6 +282260,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 3650.75,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 3650.75,
           "stock_status": "in_stock"
         }
@@ -286825,6 +287047,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 4503.99,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 4503.99,
           "stock_status": "limited_stock"
         }
@@ -305960,6 +306188,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 3765.21,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 3765.21,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -311744,6 +311978,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 4236.01,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 4236.01,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -316550,6 +316790,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 2890.99,
+          "stock_status": "supplier_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 2890.99,
           "stock_status": "supplier_stock"
         }
@@ -321617,6 +321863,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 3099.99,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 3099.99,
           "stock_status": "in_stock"
         }
@@ -326835,6 +327087,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 3499.0,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 3499.0,
           "stock_status": "in_stock"
         }
@@ -335671,6 +335929,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 4589.11,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 4589.11,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -340282,6 +340546,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 2999.99,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 2999.99,
           "stock_status": "in_stock"
         }
@@ -351384,6 +351654,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 3706.36,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 3706.36,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": "PC Garage",
@@ -356467,6 +356743,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 3882.91,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 3882.91,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -356871,6 +357153,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 4009.66,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 4009.66,
           "stock_status": "in_stock"
         }
@@ -362191,6 +362479,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 4236.01,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 4236.01,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -366558,6 +366852,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 3875.99,
           "stock_status": "supplier_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 3875.99,
+          "stock_status": "supplier_stock"
         }
       ],
       "seller": "Flanco",
@@ -370366,6 +370666,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 3048.99,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 3048.99,
           "stock_status": "in_stock"
         }
@@ -375823,6 +376129,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 3499.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 3499.99,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -376455,6 +376767,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 5490.0,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 5490.0,
           "stock_status": "limited_stock"
         }
@@ -380588,6 +380906,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 2352.81,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 2352.81,
           "stock_status": "in_stock"
         }
@@ -389208,6 +389532,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 2705.91,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 2705.91,
           "stock_status": "in_stock"
         }
@@ -402261,6 +402591,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 5304.52,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 5304.52,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -405492,6 +405828,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 5847.51,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 5847.51,
           "stock_status": "in_stock"
         }
@@ -411816,6 +412158,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 6388.04,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 6388.04,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -414863,6 +415211,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 2199.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 2199.99,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -417496,6 +417850,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 2699.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 2699.99,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -418005,6 +418365,12 @@
         {
           "date": "2026-12-19",
           "observed_at": "2026-12-19T07:09:18.406741+00:00",
+          "price": 5999.99,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 5999.99,
           "stock_status": "limited_stock"
         }
@@ -422434,6 +422800,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 2981.34,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 2981.34,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -426531,6 +426903,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 2661.12,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 2661.12,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -429011,6 +429389,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 2169.23,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 2169.23,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -429381,6 +429765,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 3577.23,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 3577.23,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -429604,6 +429994,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 2941.31,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 2941.31,
           "stock_status": "in_stock"
         }
@@ -429884,6 +430280,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 3882.91,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 3882.91,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -430022,6 +430424,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 3294.41,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 3294.41,
           "stock_status": "in_stock"
         }
@@ -430439,6 +430847,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 2991.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 2991.99,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "Flanco",
@@ -430569,6 +430983,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 2745.99,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 2745.99,
           "stock_status": "in_stock"
         }
@@ -430703,6 +431123,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 3098.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 3098.99,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "Flanco",
@@ -430833,6 +431259,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 2988.99,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 2988.99,
           "stock_status": "limited_stock"
         }
@@ -431019,6 +431451,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 6930.0,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 6930.0,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -431108,6 +431546,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 2352.81,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 2352.81,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -431137,12 +431581,18 @@
           "observed_at": "2026-12-18T14:31:05.270223+00:00",
           "price": 5301.77,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 5303.97,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
       "is_marketplace": null,
       "all_time_low": 5301.77,
-      "all_time_high": 5301.77,
+      "all_time_high": 5303.97,
       "first_seen": "2026-12-17"
     },
     "https://emag.ro/laptop-lenovo-v15-g7-fhd-15-6-inch-intel-core-3-304-16gb-512gb-ssd-free-dos-business-black-83vf004tri/pd/DKW9907BM": {
@@ -431188,6 +431638,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 5078.99,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 5078.99,
           "stock_status": "in_stock"
         }
@@ -431302,6 +431758,12 @@
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
           "price": 5707.99,
           "stock_status": "supplier_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
+          "price": 5707.99,
+          "stock_status": "supplier_stock"
         }
       ],
       "seller": "Flanco",
@@ -431348,6 +431810,12 @@
         {
           "date": "2026-12-20",
           "observed_at": "2026-12-20T00:16:35.249461+00:00",
+          "price": 3939.99,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-20",
+          "observed_at": "2026-12-20T07:17:19.892122+00:00",
           "price": 3939.99,
           "stock_status": "in_stock"
         }
