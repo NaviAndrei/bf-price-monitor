@@ -12696,36 +12696,6 @@
       "site": "emag",
       "history": [
         {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 3499.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 3499.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 3398.89,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 3398.89,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 3398.89,
-          "stock_status": "in_stock"
-        },
-        {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
           "price": 3398.89,
@@ -17746,6 +17716,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 4190.0,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 4190.0,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -21969,36 +21945,6 @@
       "title": "Laptop Lenovo V15 G5 IRL cu procesor Intel Core™ i5-13420H pana la 4.60 GHz, 15.6\" FHD IPS, 16GB RAM, 1TB SSD, Intel® UHD Graphics, No OS",
       "site": "emag",
       "history": [
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 3399.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 3399.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 3399.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 3399.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 3399.99,
-          "stock_status": "in_stock"
-        },
         {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
@@ -27018,6 +26964,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 4477.0,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 4477.0,
           "stock_status": "limited_stock"
         }
@@ -36036,36 +35988,6 @@
       "site": "emag",
       "history": [
         {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 2199.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 2199.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 2199.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 2199.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 2199.99,
-          "stock_status": "in_stock"
-        },
-        {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
           "price": 2199.99,
@@ -41074,6 +40996,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 2299.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2299.99,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -41086,36 +41014,6 @@
       "title": "Laptop Lenovo V15 G5 IRL cu procesor Intel Core™ i3-1315U pana la 4.50 GHz, 15.6\" FHD IPS, 16GB RAM, 512GB SSD, Intel® UHD Graphics, No OS",
       "site": "emag",
       "history": [
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 2999.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 2999.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 2999.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 2999.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 2999.99,
-          "stock_status": "in_stock"
-        },
         {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
@@ -46135,6 +46033,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 3685.35,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 3685.35,
           "stock_status": "limited_stock"
         }
@@ -64820,36 +64724,6 @@
       "site": "emag",
       "history": [
         {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 2399.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 2399.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 2399.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 2399.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 2399.99,
-          "stock_status": "in_stock"
-        },
-        {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
           "price": 2399.99,
@@ -69858,6 +69732,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 2949.38,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2949.38,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -74738,36 +74618,6 @@
       "title": "Laptop Lenovo V15 G4 AMN cu procesor AMD Ryzen™ 5 7520U pana la 4.3GHz, 15.6\" Full HD, 16GB LPDDR5, 512GB SSD, AMD Radeon™ 610M Graphics, No OS, Business Black, 3y Courier or Carry-in",
       "site": "emag",
       "history": [
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 2899.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 2899.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 2899.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 2899.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 2899.99,
-          "stock_status": "in_stock"
-        },
         {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
@@ -79789,6 +79639,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 3099.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3099.99,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -79801,36 +79657,6 @@
       "title": "Laptop Lenovo V15 G4 AMN cu procesor AMD Ryzen 5 7520U pana la 4.3 GHz, 15.6\", Full HD, 8GB, 512GB SSD, AMD Radeon™ 610M Graphics, No OS, Business Black, 3Y Courier/Carry-in upgrade",
       "site": "emag",
       "history": [
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 2399.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 2399.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 2399.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 2399.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 2399.99,
-          "stock_status": "in_stock"
-        },
         {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
@@ -84852,6 +84678,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 2599.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2599.99,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -84864,36 +84696,6 @@
       "title": "Laptop Lenovo V15 G4 AMN cu procesor AMD Ryzen™ 3 7320U pana la 4.1 GHz, 15.6\", Full HD, 8GB, 512GB SSD, AMD Radeon™ 610M Graphics, No OS, Business Black, 3Y Courier/Carry-in upgrade",
       "site": "emag",
       "history": [
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 2099.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 2099.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 2099.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 2099.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 2099.99,
-          "stock_status": "in_stock"
-        },
         {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
@@ -89289,6 +89091,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 2499.0,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 2499.0,
           "stock_status": "limited_stock"
         }
@@ -95380,36 +95188,6 @@
       "site": "emag",
       "history": [
         {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 2779.41,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 2820.47,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 2820.47,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 2820.47,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 2820.47,
-          "stock_status": "in_stock"
-        },
-        {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
           "price": 2820.47,
@@ -100304,6 +100082,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 3119.94,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3119.94,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -100316,30 +100100,6 @@
       "title": "Laptop Lenovo 15.6'' V15 G4 ABP, FHD, Procesor AMD Ryzen™ 5 5625U (16M Cache, up to 4.3 GHz), 8GB DDR4, 512GB SSD, AMD Radeon, No OS, Business Black",
       "site": "emag",
       "history": [
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 3250.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 3250.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 3090.75,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 3090.75,
-          "stock_status": "in_stock"
-        },
         {
           "date": "2026-10-06",
           "observed_at": "2026-10-06T17:29:25.956779+00:00",
@@ -102487,6 +102247,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 2745.99,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2745.99,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -102499,30 +102265,6 @@
       "title": "Laptop Lenovo V15 G4 AMN 82YU0103RM, 15.6 inch 1920x1080, AMD 7520U 4 C / 8 T, 2.8 GHz - 4.3 GHz, 4 MB cache, 15 W, 8 GB LPDDR5, 256 GB SSD, AMD 610M, Free DOS, Tastatura English, Business Black",
       "site": "emag",
       "history": [
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 2712.37,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 2712.37,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 2712.37,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 2712.37,
-          "stock_status": "in_stock"
-        },
         {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
@@ -107452,6 +107194,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 2604.26,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 2604.26,
           "stock_status": "in_stock"
         }
@@ -126892,30 +126640,6 @@
       "site": "emag",
       "history": [
         {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 2540.87,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 2540.87,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 2701.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 2540.87,
-          "stock_status": "in_stock"
-        },
-        {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
           "price": 2540.87,
@@ -131802,6 +131526,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 2604.26,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 2604.26,
           "stock_status": "in_stock"
         }
@@ -146668,12 +146398,6 @@
       "site": "emag",
       "history": [
         {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 3121.41,
-          "stock_status": "in_stock"
-        },
-        {
           "date": "2026-10-05",
           "observed_at": "2026-10-05T16:29:50.367707+00:00",
           "price": 3121.41,
@@ -147924,6 +147648,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 3036.69,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 3036.69,
           "stock_status": "in_stock"
         }
@@ -155816,12 +155546,6 @@
       "site": "emag",
       "history": [
         {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 6499.99,
-          "stock_status": "in_stock"
-        },
-        {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T13:32:17.173963+00:00",
           "price": 6499.99,
@@ -159022,6 +158746,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 6699.99,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 6699.99,
           "stock_status": "limited_stock"
         }
@@ -169305,6 +169035,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 3891.57,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3891.57,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -178469,36 +178205,6 @@
       "site": "pcgarage",
       "history": [
         {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 4333.36,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 4198.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 4333.36,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 4198.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 4333.36,
-          "stock_status": "in_stock"
-        },
-        {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
           "price": 4707.07,
@@ -179289,6 +178995,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 5370.64,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 4366.9,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -179301,36 +179013,6 @@
       "title": "Laptop ASUS 15.6'' Vivobook Go 15 E1504FA, FHD, Procesor AMD Ryzen™ 5 40 (4M Cache, up to 4.3 GHz), 8GB LPDDR5, 256GB SSD, AMD Radeon 610M, No OS, Mixed Black",
       "site": "pcgarage",
       "history": [
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 2217.76,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 2148.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 2217.76,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 2148.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 2217.76,
-          "stock_status": "in_stock"
-        },
         {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
@@ -184771,6 +184453,12 @@
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 2818.94,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2292.1,
           "stock_status": "in_stock"
         }
       ],
@@ -192527,36 +192215,6 @@
       "site": "pcgarage",
       "history": [
         {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 2424.16,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 2348.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 2424.16,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 2348.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 2424.16,
-          "stock_status": "in_stock"
-        },
-        {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
           "price": 2633.22,
@@ -197954,6 +197612,12 @@
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 2953.24,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2401.3,
           "stock_status": "in_stock"
         }
       ],
@@ -213264,36 +212928,6 @@
       "site": "flanco",
       "history": [
         {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 3633.99,
-          "stock_status": "supplier_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 3679.99,
-          "stock_status": "supplier_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 3679.99,
-          "stock_status": "supplier_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 3679.99,
-          "stock_status": "supplier_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 3679.99,
-          "stock_status": "supplier_stock"
-        },
-        {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
           "price": 3679.99,
@@ -218066,6 +217700,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 3999.99,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 3999.99,
           "stock_status": "in_stock"
         }
@@ -230415,18 +230055,6 @@
       "site": "emag",
       "history": [
         {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 2724.56,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 2781.99,
-          "stock_status": "in_stock"
-        },
-        {
           "date": "2026-10-05",
           "observed_at": "2026-10-05T23:24:51.868872+00:00",
           "price": 2724.56,
@@ -231031,6 +230659,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 2712.37,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2712.37,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -231043,18 +230677,6 @@
       "title": "Laptop Lenovo V15 G5 IRL cu procesor Intel Core i5-13420H pana la 4.60 GHz, 15.6\" FHD, 16GB DDR5 RAM, 1TB SSD, Intel UHD Graphics, Windows 11 Pro",
       "site": "emag",
       "history": [
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 4550.0,
-          "stock_status": "limited_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 4550.0,
-          "stock_status": "limited_stock"
-        },
         {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
@@ -233872,6 +233494,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 4690.0,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 4690.0,
           "stock_status": "limited_stock"
         }
@@ -241878,36 +241506,6 @@
       "site": "emag",
       "history": [
         {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 2805.64,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 2805.64,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 2805.64,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 2805.64,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 2805.64,
-          "stock_status": "in_stock"
-        },
-        {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
           "price": 2805.64,
@@ -246866,6 +246464,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 3205.07,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 3205.07,
           "stock_status": "in_stock"
         }
@@ -256468,6 +256072,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 5990.0,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 5990.0,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -256480,36 +256090,6 @@
       "title": "Laptop ASUS 15.6'' Vivobook 15 X1504MA, FHD, Procesor Intel® Core™ 7 350 (6M Cache, up to 4.80 GHz), 16GB DDR5, 512GB SSD, Intel Graphics, No OS, Cool Silver",
       "site": "pcgarage",
       "history": [
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 3817.36,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 3698.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 3817.36,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 3698.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 3817.36,
-          "stock_status": "in_stock"
-        },
         {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
@@ -261908,6 +261488,12 @@
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 4833.44,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3930.1,
           "stock_status": "limited_stock"
         }
       ],
@@ -267893,6 +267479,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 3356.14,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2728.9,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -272512,6 +272104,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 4430.54,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3602.5,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -272524,36 +272122,6 @@
       "title": "Laptop ASUS 15.6'' Vivobook 15 X1504MA, FHD, Procesor Intel® Core™ 5 320 (6M Cache, up to 4.60 GHz), 16GB DDR5, 1TB SSD, Intel Graphics, No OS, Cool Silver",
       "site": "pcgarage",
       "history": [
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 4333.36,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 4198.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 4333.36,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 4198.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 4333.36,
-          "stock_status": "in_stock"
-        },
         {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
@@ -277953,6 +277521,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 5504.94,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 4476.1,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -278042,36 +277616,6 @@
       "title": "Laptop 15.6\" Lenovo V15 G5 Intel i5-13420H (12MB 4.6GHz) 8GB DDR5 512GB SSD UHD graphics IRL FHD Negru",
       "site": "emag",
       "history": [
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 3527.51,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 3577.23,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 3577.23,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 3577.23,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 3577.23,
-          "stock_status": "in_stock"
-        },
         {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
@@ -281125,6 +280669,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 3650.75,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3650.75,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -281137,36 +280687,6 @@
       "title": "Laptop Lenovo V15 G5 IRL cu procesor Intel Core™ 5 210H pana la 4.80 GHz, 15.6\" FHD IPS, 16GB RAM, 512GB SSD, Intel® Graphics, No OS, Business Black",
       "site": "emag",
       "history": [
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 3299.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 3299.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 3299.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 3299.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 3299.99,
-          "stock_status": "in_stock"
-        },
         {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
@@ -285844,6 +285364,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 4503.99,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 4503.99,
           "stock_status": "limited_stock"
         }
@@ -299425,36 +298951,6 @@
       "site": "pcgarage",
       "history": [
         {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 3610.96,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 3498.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 3610.96,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 3498.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 3610.96,
-          "stock_status": "in_stock"
-        },
-        {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
           "price": 3922.37,
@@ -304853,6 +304349,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 4296.24,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3493.3,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -305292,36 +304794,6 @@
       "title": "Laptop ASUS 15.6'' Vivobook 15 X1504MA, FHD, Procesor Intel® Core™ 7 350 (6M Cache, up to 4.80 GHz), 16GB DDR5, 512GB SSD, Intel Graphics, No OS, Quiet Blue",
       "site": "pcgarage",
       "history": [
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T00:48:04.814946+00:00",
-          "price": 3817.36,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T07:10:56.754763+00:00",
-          "price": 3698.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T12:48:21.622966+00:00",
-          "price": 3817.36,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T17:40:28.174777+00:00",
-          "price": 3698.99,
-          "stock_status": "in_stock"
-        },
-        {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 3817.36,
-          "stock_status": "in_stock"
-        },
         {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
@@ -310721,6 +310193,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 4833.44,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3930.1,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": "PC Garage",
@@ -315900,12 +315378,6 @@
       "site": "emag",
       "history": [
         {
-          "date": "2026-10-03",
-          "observed_at": "2026-10-03T20:16:50.786696+00:00",
-          "price": 3099.99,
-          "stock_status": "in_stock"
-        },
-        {
           "date": "2026-10-04",
           "observed_at": "2026-10-04T00:11:35.668630+00:00",
           "price": 3099.99,
@@ -320894,6 +320366,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 3099.99,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 3099.99,
           "stock_status": "in_stock"
         }
@@ -326376,6 +325854,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 3636.07,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 3636.07,
           "stock_status": "in_stock"
         }
@@ -335476,6 +334960,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 5236.34,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 4257.7,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -340351,6 +339841,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 3099.99,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 3099.99,
           "stock_status": "in_stock"
         }
@@ -351717,6 +351213,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 4229.09,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3438.7,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": "PC Garage",
@@ -357022,6 +356524,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 4430.54,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3602.5,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -357686,6 +357194,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 4009.66,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 4009.66,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -357880,6 +357394,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 4099.99,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 4099.99,
           "stock_status": "in_stock"
         }
@@ -363388,6 +362908,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 4833.44,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3930.1,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -368001,6 +367527,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 4266.99,
           "stock_status": "supplier_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 4266.99,
+          "stock_status": "supplier_stock"
         }
       ],
       "seller": "Flanco",
@@ -372073,6 +371605,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 3048.99,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 3048.99,
           "stock_status": "in_stock"
         }
@@ -377794,6 +377332,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 3499.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3499.99,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -378648,6 +378192,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 5490.0,
+          "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 5490.0,
           "stock_status": "limited_stock"
         }
@@ -383004,6 +382554,12 @@
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 2684.64,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2182.9,
           "stock_status": "in_stock"
         }
       ],
@@ -391846,6 +391402,12 @@
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 3087.54,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2510.5,
           "stock_status": "in_stock"
         }
       ],
@@ -405120,6 +404682,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 5773.56,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 4694.51,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -408615,6 +408183,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 5847.51,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 5847.51,
           "stock_status": "in_stock"
         }
@@ -415215,6 +414789,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 6388.04,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 6388.04,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -418526,6 +418106,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 2199.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2199.99,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -421421,6 +421007,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 2699.99,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 2699.99,
           "stock_status": "in_stock"
         }
@@ -426769,6 +426361,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 3220.49,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3220.49,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": null,
@@ -431106,6 +430704,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 2658.91,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2658.91,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -433892,6 +433496,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 2168.13,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2168.13,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -434781,6 +434391,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 3356.14,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2728.9,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -435281,6 +434897,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 4430.54,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3602.5,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "PC Garage",
@@ -435618,6 +435240,12 @@
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 3759.04,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3056.5,
           "stock_status": "in_stock"
         }
       ],
@@ -436400,6 +436028,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 2991.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2991.99,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "Flanco",
@@ -436776,6 +436410,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 2745.99,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 2745.99,
           "stock_status": "in_stock"
         }
@@ -437156,6 +436796,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 3098.99,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3098.99,
+          "stock_status": "in_stock"
         }
       ],
       "seller": "Flanco",
@@ -437534,6 +437180,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 2988.99,
           "stock_status": "limited_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2988.99,
+          "stock_status": "limited_stock"
         }
       ],
       "seller": "Flanco",
@@ -437640,6 +437292,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T04:17:07.355230+00:00",
+          "price": 2593.03,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 2593.03,
           "stock_status": "in_stock"
         }
@@ -438042,6 +437700,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 6366.0,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 6366.0,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -438394,6 +438058,12 @@
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 2684.64,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 2182.9,
           "stock_status": "in_stock"
         }
       ],
@@ -438971,6 +438641,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 6134.99,
+          "stock_status": "supplier_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 6134.99,
           "stock_status": "supplier_stock"
         }
@@ -440251,6 +439927,12 @@
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
           "price": 3577.23,
           "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
+          "price": 3577.23,
+          "stock_status": "in_stock"
         }
       ],
       "seller": null,
@@ -440446,6 +440128,12 @@
         {
           "date": "2027-01-01",
           "observed_at": "2027-01-01T21:54:46.592363+00:00",
+          "price": 3199.99,
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2027-01-02",
+          "observed_at": "2027-01-02T02:20:25.623854+00:00",
           "price": 3199.99,
           "stock_status": "in_stock"
         }
